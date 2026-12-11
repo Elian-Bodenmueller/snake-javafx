@@ -1,7 +1,7 @@
 # Snake (Java / JavaFX)
 
 The classic Snake game, built in Java with JavaFX during my first apprenticeship year
-at the Berufsbildungscenter (BBC) Bern, December 2026.
+at the Berufsbildungscenter (BBC) Bern (2026).
 
 I wrote the game code myself: scene navigation, snake movement and growth,
 food spawning, collision detection, score, high score and restart. The project brief
